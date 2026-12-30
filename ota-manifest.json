@@ -1,9 +1,9 @@
 {
-  "version": 20026,
-  "version_name": "2.0.26",
+  "version": 20027,
+  "version_name": "2.0.27",
   "url": "http://192.168.151.101:8765/firmware.bin.b64",
   "encoding": "base64",
-  "sha256": "7641c810ac3bb3458d7784ffb3a093e1a9ca1d27cb9371762081bb79ba9877f8",
+  "sha256": "06b3269a3fc1edff5efeeb2929e520bc8ccb15e4873cbb6243b6856e90d2fed5",
   "size": 2709008,
   "assets_version": 2,
   "assets_manifest_url": "https://raw.githubusercontent.com/t-endo30/pokedex-tab5-ota/main/assets-manifest.txt"
