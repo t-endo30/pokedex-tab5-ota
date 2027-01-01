@@ -1,10 +1,10 @@
 {
-  "version": 20082,
-  "version_name": "2.0.82",
+  "version": 20084,
+  "version_name": "2.0.84",
   "url": "https://raw.githubusercontent.com/t-endo30/pokedex-tab5-ota/main/firmware.bin.b64",
   "encoding": "base64",
-  "sha256": "6820a0e73b48c63e97a7f9151ac3550a6b34246da72ad33626c2ddc7f6e92195",
-  "size": 2835168,
+  "sha256": "be05e988141119c0117690d5ac32f6000082ebd92f0d468687b7394cefffe622",
+  "size": 2836256,
   "assets_version": 2,
   "assets_manifest_url": "https://raw.githubusercontent.com/t-endo30/pokedex-tab5-ota/main/assets-manifest.txt"
 }
